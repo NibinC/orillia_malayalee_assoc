@@ -60,7 +60,7 @@ end
 
 gem "devise", "~> 4.9"
 gem "stripe", "~> 17.0"
-gem "money-rails", "~> 1.15"
+gem "money-rails", "~> 2.0"
 gem "wicked_pdf", "~> 2.8"
 gem "wkhtmltopdf-binary", "~> 0.12.6"
 gem "sassc", "~> 2.4"
